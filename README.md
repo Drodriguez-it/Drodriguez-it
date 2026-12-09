@@ -12,14 +12,19 @@ I've spent the last year and a half keeping a mid-sized company's users, endpoin
 
 ## 🛠️ What I work with
 
-**Identity and endpoints:** Microsoft 365, Entra ID, Intune
-**Infrastructure:** VMware vSphere, Cisco networking
-**Security tools:** CrowdStrike Falcon, Darktrace, Proofpoint, Cloudflare
-**Learning:** Linux, networking fundamentals, Python and PowerShell scripting
+- **Identity and endpoints:** Microsoft 365, Entra ID, Intune
+- **Infrastructure:** VMware vSphere, Cisco networking
+- **Security tools:** CrowdStrike Falcon, Darktrace, Proofpoint, Cloudflare
+- **Learning:** Linux, networking fundamentals, Python and PowerShell scripting
+
+## 🏅 Certifications and training
+
+| Credential | Issuer | Completed | Credential ID |
+|---|---|---|---|
+| Pre Security Learning Path (19 hrs) | TryHackMe | July 2026 | [THM-4WPVSXAXIC](https://tryhackme.com/certificate/THM-4WPVSXAXIC) |
 
 ## 📚 Currently learning
 
-- [x] TryHackMe: Pre Security path
 - [ ] TryHackMe: SOC Level 1 path *(in progress)*
 - [ ] CompTIA Security+ *(studying)*
 
@@ -29,5 +34,5 @@ I've spent the last year and a half keeping a mid-sized company's users, endpoin
 
 ## 📫 Connect
 
-- TryHackMe: (https://tryhackme.com/p/davidirodriguez59)
-- LinkedIn:  (https://www.linkedin.com/in/david-rodriguez-620b66277/)
+- [TryHackMe](https://tryhackme.com/p/davidirodriguez59)
+- [LinkedIn](https://www.linkedin.com/in/david-rodriguez-620b66277/)
