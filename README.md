@@ -29,5 +29,5 @@ I've spent the last year and a half keeping a mid-sized company's users, endpoin
 
 ## 📫 Connect
 
-- TryHackMe: *add your profile link*
-- LinkedIn: *add your profile link*
+- TryHackMe: (https://tryhackme.com/p/davidirodriguez59)
+- LinkedIn:  (https://www.linkedin.com/in/david-rodriguez-620b66277/)
