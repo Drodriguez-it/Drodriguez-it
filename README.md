@@ -1,0 +1,33 @@
+# Hi, I'm David 👋
+
+**IT support and junior network admin in Dallas, TX. Working toward SOC, then red team.**
+
+I've spent the last year and a half keeping a mid-sized company's users, endpoints and network running. Now I'm building the security side: studying for Security+, working through hands-on labs, and documenting everything I learn here.
+
+## 🎯 Where I'm headed
+
+1. **Now:** IT support and network administration
+2. **Next:** SOC analyst (detection, triage, incident response)
+3. **Goal:** Red team / offensive security
+
+## 🛠️ What I work with
+
+**Identity and endpoints:** Microsoft 365, Entra ID, Intune
+**Infrastructure:** VMware vSphere, Cisco networking
+**Security tools:** CrowdStrike Falcon, Darktrace, Proofpoint, Cloudflare
+**Learning:** Linux, networking fundamentals, Python and PowerShell scripting
+
+## 📚 Currently learning
+
+- [x] TryHackMe: Pre Security path
+- [ ] TryHackMe: SOC Level 1 path *(in progress)*
+- [ ] CompTIA Security+ *(studying)*
+
+## 🧪 What you'll find here
+
+- **[security-portfolio](https://github.com/Drodriguez-it/security-portfolio)**: my home lab builds, lab and CTF write-ups, and scripts I've written along the way
+
+## 📫 Connect
+
+- TryHackMe: *add your profile link*
+- LinkedIn: *add your profile link*
